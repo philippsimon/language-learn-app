@@ -23,3 +23,4 @@ See [the authoring guide](requirements-guide.md) and [open questions](open-quest
 | [REQ-011](requirements/REQ-011.md) | Read words aloud | Proposed | A speaker button reads a word aloud with the browser's built-in speech voices. | study, audio, accessibility |
 | [REQ-012](requirements/REQ-012.md) | Daily new-word limit and topic filter | Proposed | Learners set how many new words a day are introduced and can limit study to chosen topics. | study, settings |
 | [REQ-013](requirements/REQ-013.md) | Light and dark theme | Proposed | The app follows the system colour scheme or a chosen light or dark theme. | ui, accessibility |
+| [REQ-014](requirements/REQ-014.md) | Translated user interface | Confirmed | The UI is translated with vue-i18n into German, English, Spanish, French, Italian and European Portuguese; the browser language is the default and can be changed in the settings. | ui, languages, i18n |
