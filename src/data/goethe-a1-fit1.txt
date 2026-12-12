@@ -1,0 +1,734 @@
+# Goethe-Zertifikat A1: Fit in Deutsch 1 – headwords from the official word list
+# (Goethe-Institut, 2nd edition 2024). Translations written for this app.
+# Format: topic|German|German plural|English|Spanish|French|Italian|Portuguese
+# A
+general|ab|-|from (time)|a partir de|à partir de|da (tempo)|a partir de
+general|aber|-|but|pero|mais|ma|mas
+verbs|abfahren|-|to depart|salir (partir)|partir|partire|partir
+verbs|abgeben|-|to hand in|entregar|rendre (remettre)|consegnare|entregar
+verbs|abholen|-|to pick up|recoger|aller chercher|andare a prendere|buscar (ir buscar)
+general|die Achtung|-|attention|la atención|l'attention|l'attenzione|a atenção
+general|die Adresse|Adressen|address|la dirección|l'adresse|l'indirizzo|o endereço
+general|die Ahnung|Ahnungen|idea (clue)|la idea|l'idée|l'idea|a ideia
+general|alle|-|all (everybody)|todos|tous|tutti|todos
+general|allein|-|alone|solo|seul|da solo|sozinho
+general|also|-|so (therefore)|entonces|donc|quindi|então
+adjectives|alt|-|old|viejo|vieux|vecchio|velho
+general|das Alter|-|age|la edad|l'âge|l'età|a idade
+general|an|-|at / on|en|à / sur|a / su|em
+general|ander-|-|other|otro|autre|altro|outro
+general|der Anfang|Anfänge|beginning|el comienzo|le début|l'inizio|o começo
+verbs|anfangen|-|to begin|empezar|commencer|cominciare|começar
+general|die Angst|Ängste|fear|el miedo|la peur|la paura|o medo
+verbs|ankommen|-|to arrive|llegar|arriver|arrivare|chegar
+verbs|anrufen|-|to call (phone)|llamar (por teléfono)|appeler (téléphoner)|telefonare|telefonar
+media|der Anruf|Anrufe|phone call|la llamada|l'appel|la telefonata|a chamada
+media|der Anrufbeantworter|Anrufbeantworter|answering machine|el contestador automático|le répondeur|la segreteria telefonica|a secretária eletrônica
+general|die Antwort|Antworten|answer|la respuesta|la réponse|la risposta|a resposta
+verbs|antworten|-|to answer|responder|répondre|rispondere|responder
+media|die Anzeige|Anzeigen|advertisement|el anuncio|l'annonce|l'annuncio|o anúncio
+food|der Apfel|Äpfel|apple|la manzana|la pomme|la mela|a maçã
+city|die Apotheke|Apotheken|pharmacy|la farmacia|la pharmacie|la farmacia|a farmácia
+food|der Appetit|-|appetite|el apetito|l'appétit|l'appetito|o apetite
+people|die Arbeit|Arbeiten|work|el trabajo|le travail|il lavoro|o trabalho
+verbs|arbeiten|-|to work|trabajar|travailler|lavorare|trabalhar
+adjectives|arbeitslos|-|unemployed|desempleado|au chômage|disoccupato|desempregado
+body|der Arm|Arme|arm|el brazo|le bras|il braccio|o braço
+media|der Artikel|Artikel|article|el artículo|l'article|l'articolo|o artigo
+people|der Arzt|Ärzte|doctor (male)|el médico|le médecin|il medico|o médico
+people|die Ärztin|Ärztinnen|doctor (female)|la médica|la médecin|la dottoressa|a médica
+general|auch|-|also|también|aussi|anche|também
+general|auf|-|on|sobre (en)|sur|su|sobre (em)
+verbs|aufmachen|-|to open|abrir|ouvrir|aprire|abrir
+verbs|aufpassen|-|to pay attention|prestar atención|faire attention|fare attenzione|prestar atenção
+verbs|aufräumen|-|to tidy up|ordenar|ranger|mettere in ordine|arrumar
+adjectives|auf sein|-|to be open|estar abierto|être ouvert|essere aperto|estar aberto
+verbs|aufstehen|-|to get up|levantarse|se lever|alzarsi|levantar-se
+body|das Auge|Augen|eye|el ojo|l'œil|l'occhio|o olho
+general|aus|-|from / out of|de (procedencia)|de (provenance)|da (provenienza)|de (origem)
+leisure|der Ausflug|Ausflüge|trip (excursion)|la excursión|l'excursion|la gita|o passeio (excursão)
+travel|das Ausland|-|abroad|el extranjero|l'étranger|l'estero|o exterior (estrangeiro)
+verbs|aussehen|-|to look (appear)|parecer (tener aspecto)|avoir l'air|sembrare (avere l'aspetto)|parecer (ter aparência)
+adjectives|aus sein|-|to be over|haber terminado|être fini|essere finito|ter acabado
+verbs|aussteigen|-|to get off|bajarse|descendre|scendere|descer
+travel|das Auto|Autos|car|el coche|la voiture|la macchina|o carro
+travel|der Automat|Automaten|vending machine|la máquina expendedora|le distributeur|il distributore automatico|a máquina automática
+# B
+people|das Baby|Babys|baby|el bebé|le bébé|il bambino (neonato)|o bebê
+home|das Bad|Bäder|bathroom|el baño|la salle de bains|il bagno|o banheiro
+travel|der Bahnhof|Bahnhöfe|train station|la estación de tren|la gare|la stazione|a estação de trem
+travel|der Bahnsteig|Bahnsteige|platform|el andén|le quai|il binario (marciapiede)|a plataforma
+general|bald|-|soon|pronto|bientôt|presto|logo (em breve)
+leisure|der Ball|Bälle|ball|la pelota|le ballon|la palla|a bola
+food|die Banane|Bananen|banana|el plátano|la banane|la banana|a banana
+leisure|die Band|Bands|band (music)|la banda (grupo)|le groupe (de musique)|la band|a banda
+leisure|der Basketball|Basketbälle|basketball|el baloncesto|le basket|la pallacanestro|o basquete
+verbs|basteln|-|to do crafts|hacer manualidades|bricoler|fare lavoretti|fazer artesanato
+body|der Bauch|Bäuche|belly|la barriga|le ventre|la pancia|a barriga
+nature|der Baum|Bäume|tree|el árbol|l'arbre|l'albero|a árvore
+verbs|bedeuten|-|to mean|significar|signifier|significare|significar
+general|bei|-|at / with (someone)|en casa de / con|chez|da (presso)|na casa de / com
+general|beide|-|both|ambos|les deux|entrambi|ambos
+verbs|bekommen|-|to get (receive)|recibir|recevoir|ricevere|receber
+people|der Beruf|Berufe|profession|la profesión|le métier|la professione|a profissão
+adjectives|besetzt|-|occupied (taken)|ocupado|occupé|occupato|ocupado
+general|besonders|-|especially|especialmente|particulièrement|particolarmente|especialmente
+adjectives|besser|-|better|mejor|mieux|meglio|melhor
+adjectives|best-|-|best|el mejor|le meilleur|il migliore|o melhor
+verbs|besuchen|-|to visit|visitar|rendre visite à|visitare|visitar
+home|das Bett|Betten|bed|la cama|le lit|il letto|a cama
+verbs|bezahlen|-|to pay|pagar|payer|pagare|pagar
+city|die Bibliothek|Bibliotheken|library|la biblioteca|la bibliothèque|la biblioteca|a biblioteca
+adjectives|billig|-|cheap|barato|bon marché|economico|barato
+general|bis|-|until|hasta|jusqu'à|fino a|até
+general|bisschen|-|a bit|un poco|un peu|un po'|um pouco
+general|bitte|-|please|por favor|s'il te plaît|per favore|por favor
+verbs|bleiben|-|to stay|quedarse|rester|restare|ficar
+school|der Bleistift|Bleistifte|pencil|el lápiz|le crayon|la matita|o lápis
+adjectives|blöd|-|stupid|tonto|bête|stupido|bobo
+nature|die Blume|Blumen|flower|la flor|la fleur|il fiore|a flor
+clothes|die Bluse|Blusen|blouse|la blusa|le chemisier|la camicetta|a blusa
+verbs|brauchen|-|to need|necesitar|avoir besoin de|avere bisogno di|precisar
+media|der Brief|Briefe|letter|la carta|la lettre|la lettera|a carta
+verbs|bringen|-|to bring|traer|apporter|portare|trazer
+food|das Brot|Brote|bread|el pan|le pain|il pane|o pão
+food|das Brötchen|Brötchen|bread roll|el panecillo|le petit pain|il panino|o pãozinho
+school|das Buch|Bücher|book|el libro|le livre|il libro|o livro
+travel|der Bus|Busse|bus|el autobús|le bus|l'autobus|o ônibus
+# C
+media|die CD|CDs|CD|el CD|le CD|il CD|o CD
+media|der Comic|Comics|comic|el cómic|la bande dessinée|il fumetto|a história em quadrinhos
+media|der Computer|Computer|computer|el ordenador|l'ordinateur|il computer|o computador
+# D
+general|da|-|there|ahí|là|lì|aí
+general|der Dank|-|thanks|el agradecimiento|le remerciement|il ringraziamento|o agradecimento
+verbs|danken|-|to thank|agradecer|remercier|ringraziare|agradecer
+general|dann|-|then|luego|ensuite|poi|depois
+general|dein|-|your (informal)|tu|ton / ta|tuo|teu
+verbs|denken|-|to think|pensar|penser|pensare|pensar
+general|der, die, das|-|the|el, la|le, la|il, la|o, a
+general|deshalb|-|therefore|por eso|c'est pourquoi|perciò|por isso
+adjectives|dick|-|fat (thick)|gordo|gros|grasso|gordo
+leisure|die Disco|Discos|disco|la discoteca|la discothèque|la discoteca|a discoteca
+general|doch|-|yes (contradicting)|sí (al contrario)|si|sì (invece)|sim (pelo contrário)
+general|dort|-|there|allí|là-bas|là|lá
+general|du|-|you (informal)|tú|tu|tu|tu (você)
+adjectives|dumm|-|stupid|estúpido|stupide|stupido|burro
+general|durch|-|through|por (a través de)|à travers|attraverso|através de
+food|der Durst|-|thirst|la sed|la soif|la sete|a sede
+verbs|duschen|-|to shower|ducharse|se doucher|fare la doccia|tomar banho
+# E
+food|das Ei|Eier|egg|el huevo|l'œuf|l'uovo|o ovo
+general|ein, eine|-|a / an|un, una|un, une|un, una|um, uma
+adjectives|einfach|-|easy (simple)|fácil|simple|facile|fácil
+verbs|einkaufen|-|to go shopping|hacer la compra|faire les courses|fare la spesa|fazer compras
+verbs|einladen|-|to invite|invitar|inviter|invitare|convidar
+leisure|die Einladung|Einladungen|invitation|la invitación|l'invitation|l'invito|o convite
+general|einmal|-|once|una vez|une fois|una volta|uma vez
+school|die Eins|-|A (top grade)|el sobresaliente|la meilleure note|il voto migliore|a nota máxima
+verbs|einsteigen|-|to get on (board)|subir (a un vehículo)|monter (dans)|salire|embarcar (entrar)
+adjectives|einverstanden sein|-|to agree|estar de acuerdo|être d'accord|essere d'accordo|estar de acordo
+food|das Eis|-|ice cream|el helado|la glace|il gelato|o sorvete
+people|die Eltern|-|parents|los padres|les parents|i genitori|os pais
+general|das Ende|-|end|el final|la fin|la fine|o fim
+general|endlich|-|finally|por fin|enfin|finalmente|finalmente
+verbs|entschuldigen|-|to excuse|disculpar|excuser|scusare|desculpar
+general|die Entschuldigung|Entschuldigungen|apology / excuse me|la disculpa / perdón|l'excuse / pardon|la scusa / scusi|a desculpa / com licença
+general|er|-|he|él|il|lui|ele
+verbs|erklären|-|to explain|explicar|expliquer|spiegare|explicar
+people|der/die Erwachsene|Erwachsene|adult|el adulto|l'adulte|l'adulto|o adulto
+verbs|erzählen|-|to tell|contar|raconter|raccontare|contar
+general|es|-|it|ello (lo)|il (ce)|esso|ele (isso)
+verbs|essen|-|to eat|comer|manger|mangiare|comer
+food|das Essen|Essen|food (meal)|la comida|le repas|il cibo|a comida
+general|etwas|-|something|algo|quelque chose|qualcosa|algo
+general|euer|-|your (plural)|vuestro|votre|vostro|vosso
+# F
+school|das Fach|Fächer|school subject|la asignatura|la matière|la materia|a disciplina
+verbs|fahren|-|to drive (go)|ir (en vehículo)|aller (en véhicule)|andare (con un veicolo)|ir (de veículo)
+travel|die Fahrkarte|Fahrkarten|ticket|el billete|le billet|il biglietto|a passagem
+travel|der Fahrplan|Fahrpläne|timetable|el horario|l'horaire|l'orario|o horário
+travel|das Fahrrad|Fahrräder|bicycle|la bicicleta|le vélo|la bicicletta|a bicicleta
+people|die Familie|Familien|family|la familia|la famille|la famiglia|a família
+people|der Familienname|Familiennamen|surname|el apellido|le nom de famille|il cognome|o sobrenome
+school|der Fehler|Fehler|mistake|el error|la faute|l'errore|o erro
+home|das Fenster|Fenster|window|la ventana|la fenêtre|la finestra|a janela
+leisure|die Ferien|-|holidays (vacation)|las vacaciones|les vacances|le vacanze|as férias
+verbs|fernsehen|-|to watch TV|ver la tele|regarder la télé|guardare la TV|assistir TV
+media|das Fernsehen|-|television|la televisión|la télévision|la televisione|a televisão
+adjectives|fertig sein|-|to be finished (ready)|haber terminado (estar listo)|avoir fini (être prêt)|aver finito (essere pronto)|estar pronto
+media|der Film|Filme|film|la película|le film|il film|o filme
+verbs|finden|-|to find|encontrar|trouver|trovare|encontrar
+food|der Fisch|Fische|fish|el pescado|le poisson|il pesce|o peixe
+food|die Flasche|Flaschen|bottle|la botella|la bouteille|la bottiglia|a garrafa
+food|das Fleisch|-|meat|la carne|la viande|la carne|a carne
+verbs|fliegen|-|to fly|volar|voler (prendre l'avion)|volare|voar
+travel|der Flughafen|Flughäfen|airport|el aeropuerto|l'aéroport|l'aeroporto|o aeroporto
+travel|das Flugzeug|Flugzeuge|airplane|el avión|l'avion|l'aereo|o avião
+nature|der Fluss|Flüsse|river|el río|la rivière|il fiume|o rio
+media|das Foto|Fotos|photo|la foto|la photo|la foto|a foto
+media|der Fotoapparat|Fotoapparate|camera|la cámara de fotos|l'appareil photo|la macchina fotografica|a máquina fotográfica
+verbs|fragen|-|to ask|preguntar|demander|chiedere|perguntar
+general|die Frage|Fragen|question|la pregunta|la question|la domanda|a pergunta
+people|die Frau|Frauen|woman / Mrs|la mujer / señora|la femme / madame|la donna / signora|a mulher / senhora
+adjectives|frei|-|free|libre|libre|libero|livre
+people|der Freund|Freunde|friend (male)|el amigo|l'ami|l'amico|o amigo
+people|die Freundin|Freundinnen|friend (female)|la amiga|l'amie|l'amica|a amiga
+adjectives|freundlich|-|friendly|amable|aimable|gentile|simpático (gentil)
+adjectives|froh|-|glad (happy)|contento|content|contento|contente
+adjectives|früh|-|early|temprano|tôt|presto|cedo
+food|das Frühstück|-|breakfast|el desayuno|le petit-déjeuner|la colazione|o café da manhã
+verbs|frühstücken|-|to have breakfast|desayunar|prendre le petit-déjeuner|fare colazione|tomar café da manhã
+general|für|-|for|para|pour|per|para
+body|der Fuß|Füße|foot|el pie|le pied|il piede|o pé
+leisure|der Fußball|Fußbälle|football (soccer)|el fútbol|le football|il calcio|o futebol
+# G
+home|der Garten|Gärten|garden|el jardín|le jardin|il giardino|o jardim
+verbs|geben|-|to give|dar|donner|dare|dar
+adjectives|geboren|-|born|nacido|né|nato|nascido
+people|der Geburtstag|Geburtstage|birthday|el cumpleaños|l'anniversaire|il compleanno|o aniversário
+verbs|gefallen|-|to like (to please)|gustar|plaire|piacere|agradar
+verbs|gehen|-|to go (walk)|ir (a pie)|aller (à pied)|andare (a piedi)|ir (a pé)
+shopping|das Geld|-|money|el dinero|l'argent|i soldi|o dinheiro
+food|das Gemüse|-|vegetables|la verdura|les légumes|la verdura|os legumes
+adjectives|gemütlich|-|cosy|acogedor|confortable (douillet)|accogliente|aconchegante
+general|genug|-|enough|suficiente|assez|abbastanza|suficiente
+travel|das Gepäck|-|luggage|el equipaje|les bagages|i bagagli|a bagagem
+general|gerade|-|right now (just)|ahora mismo|en ce moment|proprio ora|agora mesmo
+general|geradeaus|-|straight ahead|todo recto|tout droit|sempre dritto|em frente
+general|gern|-|gladly (like to)|con gusto|volontiers|volentieri|com prazer
+shopping|das Geschäft|Geschäfte|shop|la tienda|le magasin|il negozio|a loja
+shopping|das Geschenk|Geschenke|present (gift)|el regalo|le cadeau|il regalo|o presente
+school|die Geschichte|Geschichten|story / history|la historia|l'histoire|la storia|a história
+adjectives|geschlossen sein|-|to be closed|estar cerrado|être fermé|essere chiuso|estar fechado
+time|gestern|-|yesterday|ayer|hier|ieri|ontem
+verbs|gewinnen|-|to win|ganar|gagner|vincere|ganhar
+food|das Glas|Gläser|glass|el vaso|le verre|il bicchiere|o copo
+verbs|glauben|-|to believe|creer|croire|credere|acreditar
+general|gleich|-|in a moment / same|enseguida / igual|tout de suite / pareil|subito / uguale|já / igual
+travel|das Gleis|Gleise|track (platform)|la vía|la voie|il binario|a linha (plataforma)
+general|das Glück|-|luck / happiness|la suerte / la felicidad|la chance / le bonheur|la fortuna / la felicità|a sorte / a felicidade
+adjectives|glücklich|-|happy|feliz|heureux|felice|feliz
+general|der Glückwunsch|Glückwünsche|congratulations|la felicitación|les félicitations|gli auguri|os parabéns
+adjectives|groß|-|big (tall)|grande (alto)|grand|grande (alto)|grande (alto)
+people|die Großeltern|-|grandparents|los abuelos|les grands-parents|i nonni|os avós
+general|der Gruß|Grüße|greeting|el saludo|la salutation|il saluto|a saudação
+adjectives|gut|-|good|bueno|bon|buono|bom
+# H
+body|das Haar|Haare|hair|el pelo|les cheveux|i capelli|o cabelo
+verbs|haben|-|to have|tener|avoir|avere|ter
+general|hallo|-|hello|hola|salut|ciao|olá
+body|der Hals|Hälse|neck (throat)|el cuello (la garganta)|le cou (la gorge)|il collo (la gola)|o pescoço (a garganta)
+verbs|halten|-|to stop (hold)|parar (sostener)|s'arrêter (tenir)|fermarsi (tenere)|parar (segurar)
+travel|die Haltestelle|Haltestellen|stop (bus/tram)|la parada|l'arrêt|la fermata|o ponto (parada)
+media|das Handy|Handys|mobile phone|el móvil|le portable|il cellulare|o celular
+home|das Haus|Häuser|house|la casa|la maison|la casa|a casa
+school|die Hausaufgabe|Hausaufgaben|homework|los deberes|les devoirs|i compiti|o dever de casa
+school|das Heft|Hefte|exercise book|el cuaderno|le cahier|il quaderno|o caderno
+verbs|heiraten|-|to marry|casarse|se marier|sposarsi|casar-se
+verbs|heißen|-|to be called|llamarse|s'appeler|chiamarsi|chamar-se
+verbs|helfen|-|to help|ayudar|aider|aiutare|ajudar
+people|der Herr|Herren|gentleman / Mr|el señor|le monsieur|il signore|o senhor
+adjectives|herzlich|-|warm (cordial)|cordial|chaleureux|cordiale|cordial
+time|heute|-|today|hoy|aujourd'hui|oggi|hoje
+general|hier|-|here|aquí|ici|qui|aqui
+leisure|das Hobby|Hobbys|hobby|el pasatiempo|le passe-temps|l'hobby|o hobby
+people|die Hochzeit|Hochzeiten|wedding|la boda|le mariage|il matrimonio|o casamento
+verbs|hoffen|-|to hope|esperar (tener esperanza)|espérer|sperare|esperar (ter esperança)
+general|hoffentlich|-|hopefully|ojalá|j'espère que|speriamo|tomara
+verbs|hören|-|to hear (listen)|escuchar|écouter|ascoltare|ouvir
+adjectives|hübsch|-|pretty|guapo|joli|carino|bonito
+nature|der Hund|Hunde|dog|el perro|le chien|il cane|o cachorro
+food|der Hunger|-|hunger|el hambre|la faim|la fame|a fome
+# I
+general|ich|-|I|yo|je|io|eu
+general|die Idee|Ideen|idea|la idea|l'idée|l'idea|a ideia
+general|Ihr (formal)|-|your (formal)|su (de usted)|votre|Suo|seu (do senhor)
+general|immer|-|always|siempre|toujours|sempre|sempre
+general|in|-|in|en|dans|in|em
+general|die Information|Informationen|information|la información|l'information|l'informazione|a informação
+nature|die Insel|Inseln|island|la isla|l'île|l'isola|a ilha
+adjectives|interessant|-|interesting|interesante|intéressant|interessante|interessante
+media|das Internet|-|internet|internet|l'internet|internet|a internet
+# J
+general|ja|-|yes|sí|oui|sì|sim
+clothes|die Jacke|Jacken|jacket|la chaqueta|la veste|la giacca|a jaqueta
+clothes|die Jeans|-|jeans|los vaqueros|le jean|i jeans|a calça jeans
+general|jeder, jede, jedes|-|every (each)|cada|chaque|ogni|cada
+time|jetzt|-|now|ahora|maintenant|adesso|agora
+people|der/die Jugendliche|Jugendliche|teenager|el adolescente|l'adolescent|l'adolescente|o adolescente
+adjectives|jung|-|young|joven|jeune|giovane|jovem
+people|der Junge|Jungen|boy|el chico|le garçon|il ragazzo|o menino
+# K
+food|der Kaffee|-|coffee|el café|le café|il caffè|o café
+food|der Kakao|-|cocoa (hot chocolate)|el cacao|le chocolat chaud|la cioccolata calda|o chocolate quente
+media|die Kamera|Kameras|camera|la cámara|la caméra|la fotocamera|a câmera
+adjectives|kalt|-|cold|frío|froid|freddo|frio
+adjectives|kaputt|-|broken|roto|cassé|rotto|quebrado
+media|die Karte|Karten|card|la tarjeta|la carte|la cartolina (biglietto)|o cartão
+food|die Kartoffel|Kartoffeln|potato|la patata|la pomme de terre|la patata|a batata
+food|der Käse|-|cheese|el queso|le fromage|il formaggio|o queijo
+nature|die Katze|Katzen|cat|el gato|le chat|il gatto|o gato
+verbs|kaufen|-|to buy|comprar|acheter|comprare|comprar
+general|kein, keine|-|no (not a)|ningún, ninguna|pas de|nessun, nessuna|nenhum, nenhuma
+verbs|kennen|-|to know (be familiar with)|conocer|connaître|conoscere|conhecer
+verbs|kennenlernen|-|to get to know|conocer (a alguien)|faire la connaissance de|fare la conoscenza di|conhecer (alguém)
+people|das Kind|Kinder|child|el niño|l'enfant|il bambino|a criança
+leisure|das Kino|Kinos|cinema|el cine|le cinéma|il cinema|o cinema
+shopping|der Kiosk|Kioske|kiosk|el quiosco|le kiosque|l'edicola|a banca (quiosque)
+general|klar|-|clear (sure)|claro|clair (bien sûr)|chiaro|claro
+school|die Klasse|Klassen|class|la clase|la classe|la classe|a turma
+school|die Klassenarbeit|Klassenarbeiten|class test|el examen|le contrôle|il compito in classe|a prova
+leisure|das Klavier|Klaviere|piano|el piano|le piano|il pianoforte|o piano
+clothes|das Kleid|Kleider|dress|el vestido|la robe|il vestito|o vestido
+adjectives|klein|-|small|pequeño|petit|piccolo|pequeno
+verbs|kochen|-|to cook|cocinar|cuisiner|cucinare|cozinhar
+verbs|kommen|-|to come|venir|venir|venire|vir
+verbs|können|-|can (to be able to)|poder|pouvoir|potere|poder
+body|der Kopf|Köpfe|head|la cabeza|la tête|la testa|a cabeça
+verbs|kosten|-|to cost|costar|coûter|costare|custar
+adjectives|krank|-|ill (sick)|enfermo|malade|malato|doente
+city|das Krankenhaus|Krankenhäuser|hospital|el hospital|l'hôpital|l'ospedale|o hospital
+food|der Kuchen|Kuchen|cake|el pastel|le gâteau|la torta|o bolo
+home|die Küche|Küchen|kitchen|la cocina|la cuisine|la cucina|a cozinha
+home|der Kühlschrank|Kühlschränke|fridge|la nevera|le réfrigérateur|il frigorifero|a geladeira
+school|der Kugelschreiber|Kugelschreiber|ballpoint pen|el bolígrafo|le stylo|la penna|a caneta
+school|der Kurs|Kurse|course|el curso|le cours|il corso|o curso
+adjectives|kurz|-|short|corto|court|corto|curto
+# L
+verbs|lachen|-|to laugh|reír|rire|ridere|rir
+home|die Lampe|Lampen|lamp|la lámpara|la lampe|la lampada|a lâmpada (luminária)
+travel|das Land|Länder|country|el país|le pays|il paese|o país
+adjectives|lang|-|long|largo|long|lungo|longo
+time|lange|-|for a long time|mucho tiempo|longtemps|a lungo|muito tempo
+adjectives|langsam|-|slow|lento|lent|lento|devagar
+adjectives|langweilig|-|boring|aburrido|ennuyeux|noioso|chato
+verbs|lassen|-|to leave (let)|dejar|laisser|lasciare|deixar
+verbs|laufen|-|to run (walk)|correr|courir|correre|correr
+verbs|leben|-|to live|vivir|vivre|vivere|viver
+adjectives|leicht|-|easy (light)|fácil (ligero)|facile (léger)|facile (leggero)|fácil (leve)
+general|leid tun|-|to be sorry|sentirlo|être désolé|dispiacere|sentir muito
+general|leider|-|unfortunately|desafortunadamente|malheureusement|purtroppo|infelizmente
+verbs|lernen|-|to learn|aprender|apprendre|imparare|aprender
+verbs|lesen|-|to read|leer|lire|leggere|ler
+people|die Leute|-|people|la gente|les gens|la gente|as pessoas
+adjectives|lieb|-|dear (kind)|querido|gentil (cher)|caro|querido
+verbs|lieben|-|to love|amar|aimer|amare|amar
+general|lieber|-|rather (prefer)|preferiblemente|plutôt|piuttosto|de preferência
+general|Lieblings-|-|favourite|favorito|préféré|preferito|favorito
+general|links|-|on the left|a la izquierda|à gauche|a sinistra|à esquerda
+general|die Lust|-|desire (feel like)|las ganas|l'envie|la voglia|a vontade
+adjectives|lustig|-|funny|divertido|drôle|divertente|engraçado
+# M
+verbs|machen|-|to do (make)|hacer|faire|fare|fazer
+people|das Mädchen|Mädchen|girl|la chica|la fille|la ragazza|a menina
+media|die Mail|Mails|e-mail|el correo electrónico|l'e-mail|l'e-mail|o e-mail
+general|das Mal|Male|time (occasion)|la vez|la fois|la volta|a vez
+general|man|-|one (people in general)|uno (se)|on|si|a gente (se)
+general|manchmal|-|sometimes|a veces|parfois|a volte|às vezes
+people|der Mann|Männer|man|el hombre|l'homme|l'uomo|o homem
+clothes|der Mantel|Mäntel|coat|el abrigo|le manteau|il cappotto|o casaco
+shopping|der Markt|Märkte|market|el mercado|le marché|il mercato|o mercado
+city|der Marktplatz|Marktplätze|market square|la plaza del mercado|la place du marché|la piazza del mercato|a praça do mercado
+food|die Marmelade|Marmeladen|jam|la mermelada|la confiture|la marmellata|a geleia
+general|mehr|-|more|más|plus|più|mais
+general|mein|-|my|mi|mon / ma|mio|meu
+food|die Milch|-|milk|la leche|le lait|il latte|o leite
+general|mindestens|-|at least|al menos|au moins|almeno|pelo menos
+food|das Mineralwasser|-|mineral water|el agua mineral|l'eau minérale|l'acqua minerale|a água mineral
+general|mit|-|with|con|avec|con|com
+verbs|mitbringen|-|to bring along|traer (consigo)|apporter|portare con sé|trazer junto
+verbs|mitkommen|-|to come along|venir (con alguien)|venir avec|venire con|vir junto
+verbs|mitmachen|-|to join in|participar|participer|partecipare|participar
+verbs|mitnehmen|-|to take along|llevarse|emporter|portare con sé|levar junto
+verbs|mögen|-|to like|gustar (querer)|aimer bien|piacere|gostar
+adjectives|möglich|-|possible|posible|possible|possibile|possível
+time|morgen|-|tomorrow|mañana|demain|domani|amanhã
+adjectives|müde|-|tired|cansado|fatigué|stanco|cansado
+leisure|die Musik|-|music|la música|la musique|la musica|a música
+verbs|müssen|-|must (to have to)|tener que|devoir|dovere|ter que
+# N
+general|nach|-|to / after|a / después de|à / après|a / dopo|para / depois de
+media|die Nachricht|Nachrichten|message (news)|el mensaje (la noticia)|le message (la nouvelle)|il messaggio (la notizia)|a mensagem (a notícia)
+general|nächst-|-|next|próximo|prochain|prossimo|próximo
+general|der Name|Namen|name|el nombre|le nom|il nome|o nome
+verbs|nehmen|-|to take|tomar|prendre|prendere|pegar (tomar)
+general|nein|-|no|no|non|no|não
+adjectives|nett|-|nice|simpático|sympa|simpatico|legal (simpático)
+adjectives|neu|-|new|nuevo|nouveau|nuovo|novo
+general|nicht|-|not|no|ne … pas|non|não
+general|nichts|-|nothing|nada|rien|niente|nada
+general|nie|-|never|nunca|jamais|mai|nunca
+general|niemand|-|nobody|nadie|personne|nessuno|ninguém
+general|noch|-|still (yet)|todavía|encore|ancora|ainda
+adjectives|normal|-|normal|normal|normal|normale|normal
+school|die Note|Noten|mark (grade)|la nota|la note|il voto|a nota
+general|die Nummer|Nummern|number|el número|le numéro|il numero|o número
+general|nur|-|only|solo|seulement|solo|só
+# O
+food|das Obst|-|fruit|la fruta|les fruits|la frutta|as frutas
+general|oder|-|or|o|ou|o|ou
+adjectives|offen|-|open|abierto|ouvert|aperto|aberto
+general|oft|-|often|a menudo|souvent|spesso|frequentemente
+general|ohne|-|without|sin|sans|senza|sem
+clothes|der Ohrring|Ohrringe|earring|el pendiente|la boucle d'oreille|l'orecchino|o brinco
+general|die Ordnung|Ordnungen|order (tidiness)|el orden|l'ordre|l'ordine|a ordem
+# P
+media|das Paket|Pakete|parcel|el paquete|le colis|il pacco|o pacote
+city|der Park|Parks|park|el parque|le parc|il parco|o parque
+verbs|passieren|-|to happen|pasar (ocurrir)|se passer|succedere|acontecer
+school|die Pause|Pausen|break|la pausa (el recreo)|la pause (la récréation)|la pausa (la ricreazione)|o intervalo
+nature|das Pferd|Pferde|horse|el caballo|le cheval|il cavallo|o cavalo
+food|die Pizza|Pizzas|pizza|la pizza|la pizza|la pizza|a pizza
+general|der Platz|Plätze|seat / square / space|el sitio / la plaza|la place|il posto / la piazza|o lugar / a praça
+city|die Post|-|post office|correos|la poste|la posta|o correio
+home|das Poster|Poster|poster|el póster|le poster|il poster|o pôster
+media|die Postkarte|Postkarten|postcard|la postal|la carte postale|la cartolina|o cartão-postal
+general|das Problem|Probleme|problem|el problema|le problème|il problema|o problema
+clothes|der Pullover|Pullover|sweater|el jersey|le pull|il maglione|o suéter
+adjectives|pünktlich|-|on time|puntual|ponctuel|puntuale|pontual
+# Q
+general|der Quatsch|-|nonsense|la tontería|les bêtises|la sciocchezza|a bobagem
+leisure|das Quiz|-|quiz|el concurso (test)|le quiz|il quiz|o quiz
+# R
+travel|das Rad|Räder|bike (wheel)|la bici (rueda)|le vélo (roue)|la bici (ruota)|a bicicleta (roda)
+school|der Radiergummi|Radiergummis|rubber (eraser)|la goma de borrar|la gomme|la gomma|a borracha
+media|das Radio|Radios|radio|la radio|la radio|la radio|o rádio
+verbs|raten|-|to guess|adivinar|deviner|indovinare|adivinhar
+leisure|das Rätsel|Rätsel|puzzle (riddle)|el acertijo|l'énigme|l'indovinello|o enigma
+verbs|recht haben|-|to be right|tener razón|avoir raison|avere ragione|ter razão
+general|rechts|-|on the right|a la derecha|à droite|a destra|à direita
+nature|der Regen|-|rain|la lluvia|la pluie|la pioggia|a chuva
+verbs|regnen|-|to rain|llover|pleuvoir|piovere|chover
+travel|die Reise|Reisen|journey (trip)|el viaje|le voyage|il viaggio|a viagem
+verbs|reiten|-|to ride (a horse)|montar a caballo|faire du cheval|andare a cavallo|andar a cavalo
+verbs|reparieren|-|to repair|reparar|réparer|riparare|consertar
+food|das Restaurant|Restaurants|restaurant|el restaurante|le restaurant|il ristorante|o restaurante
+adjectives|richtig|-|correct (right)|correcto|juste (correct)|giusto|certo
+clothes|der Ring|Ringe|ring|el anillo|la bague|l'anello|o anel
+school|der Rucksack|Rucksäcke|backpack|la mochila|le sac à dos|lo zaino|a mochila
+adjectives|ruhig|-|quiet (calm)|tranquilo|calme|tranquillo|tranquilo
+# S
+general|die Sache|Sachen|thing|la cosa|la chose|la cosa|a coisa
+food|der Saft|Säfte|juice|el zumo|le jus|il succo|o suco
+verbs|sagen|-|to say|decir|dire|dire|dizer
+food|der Salat|Salate|salad|la ensalada|la salade|l'insalata|a salada
+general|schade|-|what a pity|qué pena|dommage|peccato|que pena
+verbs|schenken|-|to give (as a present)|regalar|offrir|regalare|dar de presente
+travel|das Schiff|Schiffe|ship|el barco|le bateau|la nave|o navio
+verbs|schlafen|-|to sleep|dormir|dormir|dormire|dormir
+adjectives|schlecht|-|bad|malo|mauvais|cattivo|ruim
+verbs|schmecken|-|to taste|saber (tener sabor)|avoir bon goût|piacere (avere sapore)|ter gosto
+body|der Schmerz|Schmerzen|pain|el dolor|la douleur|il dolore|a dor
+adjectives|schnell|-|fast|rápido|rapide|veloce|rápido
+food|die Schokolade|-|chocolate|el chocolate|le chocolat|il cioccolato|o chocolate
+general|schon|-|already|ya|déjà|già|já
+adjectives|schön|-|beautiful (nice)|bonito|beau|bello|bonito
+verbs|schreiben|-|to write|escribir|écrire|scrivere|escrever
+adjectives|schwer|-|difficult (heavy)|difícil (pesado)|difficile (lourd)|difficile (pesante)|difícil (pesado)
+leisure|das Schwimmbad|Schwimmbäder|swimming pool|la piscina|la piscine|la piscina|a piscina
+verbs|schwimmen|-|to swim|nadar|nager|nuotare|nadar
+nature|der See|Seen|lake|el lago|le lac|il lago|o lago
+verbs|sehen|-|to see|ver|voir|vedere|ver
+general|sehr|-|very|muy|très|molto|muito
+verbs|sein|-|to be|ser / estar|être|essere|ser / estar
+general|sein (possessive)|-|his|su (de él)|son / sa|suo|seu (dele)
+school|die Seite|Seiten|page|la página|la page|la pagina|a página
+general|sicher|-|sure (certainly)|seguro|sûr|sicuro|com certeza
+general|sie|-|she / they|ella / ellos|elle / ils|lei / loro|ela / eles
+general|Sie (formal)|-|you (formal)|usted|vous|Lei|o senhor / a senhora
+general|so|-|so (like this)|así|ainsi (si)|così|assim
+general|sofort|-|immediately|enseguida|tout de suite|subito|imediatamente
+leisure|der Spaß|-|fun|la diversión|le plaisir (l'amusement)|il divertimento|a diversão
+adjectives|spät|-|late|tarde|tard|tardi|tarde
+time|später|-|later|más tarde|plus tard|più tardi|mais tarde
+verbs|spazieren gehen|-|to go for a walk|ir de paseo|se promener|passeggiare|passear
+leisure|das Spiel|Spiele|game|el juego|le jeu|il gioco|o jogo
+verbs|spielen|-|to play|jugar|jouer|giocare|jogar (brincar)
+city|der Spielplatz|Spielplätze|playground|el parque infantil|l'aire de jeux|il parco giochi|o parquinho
+leisure|der Sport|-|sport|el deporte|le sport|lo sport|o esporte
+school|die Sprache|Sprachen|language|el idioma|la langue|la lingua|a língua
+verbs|sprechen|-|to speak|hablar|parler|parlare|falar
+city|die Stadt|Städte|town (city)|la ciudad|la ville|la città|a cidade
+nature|der Strand|Strände|beach|la playa|la plage|la spiaggia|a praia
+city|die Straße|Straßen|street|la calle|la rue|la strada|a rua
+general|das Stück|Stücke|piece|el trozo|le morceau|il pezzo|o pedaço
+verbs|suchen|-|to look for|buscar|chercher|cercare|procurar
+shopping|der Supermarkt|Supermärkte|supermarket|el supermercado|le supermarché|il supermercato|o supermercado
+food|die Suppe|Suppen|soup|la sopa|la soupe|la zuppa|a sopa
+adjectives|süß|-|sweet (cute)|dulce (mono)|sucré (mignon)|dolce (carino)|doce (fofo)
+food|die Süßigkeiten|-|sweets|los dulces|les bonbons|i dolci|os doces
+adjectives|sympathisch|-|likeable|simpático|sympathique|simpatico|simpático
+# T
+verbs|tanzen|-|to dance|bailar|danser|ballare|dançar
+clothes|die Tasche|Taschen|bag|el bolso|le sac|la borsa|a bolsa
+shopping|das Taschengeld|-|pocket money|la paga|l'argent de poche|la paghetta|a mesada
+food|die Tasse|Tassen|cup|la taza|la tasse|la tazza|a xícara
+food|der Tee|Tees|tea|el té|le thé|il tè|o chá
+verbs|telefonieren|-|to phone|hablar por teléfono|téléphoner|telefonare|telefonar
+leisure|Tennis spielen|-|to play tennis|jugar al tenis|jouer au tennis|giocare a tennis|jogar tênis
+adjectives|teuer|-|expensive|caro|cher|caro|caro
+leisure|das Theater|Theater|theatre|el teatro|le théâtre|il teatro|o teatro
+school|das Thema|Themen|topic|el tema|le sujet|il tema|o tema
+nature|das Tier|Tiere|animal|el animal|l'animal|l'animale|o animal
+home|der Tisch|Tische|table|la mesa|la table|il tavolo|a mesa
+home|die Toilette|Toiletten|toilet|el baño (aseo)|les toilettes|il bagno (WC)|o banheiro (toalete)
+adjectives|toll|-|great|genial|super|fantastico|ótimo
+verbs|tragen|-|to wear (carry)|llevar (puesto)|porter|portare (indossare)|usar (vestir)
+adjectives|traurig|-|sad|triste|triste|triste|triste
+verbs|treffen|-|to meet|quedar (encontrarse)|rencontrer|incontrare|encontrar
+verbs|trinken|-|to drink|beber|boire|bere|beber
+clothes|das T-Shirt|T-Shirts|T-shirt|la camiseta|le T-shirt|la maglietta|a camiseta
+general|tschüss|-|bye|adiós (chao)|salut (au revoir)|ciao|tchau
+home|die Tür|Türen|door|la puerta|la porte|la porta|a porta
+# U
+travel|die U-Bahn|U-Bahnen|underground (subway)|el metro|le métro|la metropolitana|o metrô
+verbs|üben|-|to practise|practicar|s'entraîner (exercer)|esercitarsi|praticar
+general|über|-|over (about)|sobre (por encima de)|au-dessus de (sur)|sopra (su)|sobre (por cima de)
+general|überall|-|everywhere|en todas partes|partout|dappertutto|em todo lugar
+time|die Uhr|Uhren|clock (watch) / o'clock|el reloj / en punto|la montre (l'horloge) / heure|l'orologio / le ore|o relógio / horas
+general|um|-|at (time) / around|a (hora) / alrededor de|à (heure) / autour de|alle (ora) / intorno a|às (hora) / em volta de
+general|und|-|and|y|et|e|e
+general|und so weiter|-|and so on|etcétera|et cetera|eccetera|e assim por diante
+general|unser|-|our|nuestro|notre|nostro|nosso
+school|der Unterricht|-|lessons (teaching)|la clase (las clases)|le cours|la lezione|a aula
+# V
+verbs|verdienen|-|to earn|ganar (dinero)|gagner (de l'argent)|guadagnare|ganhar (dinheiro)
+verbs|vergessen|-|to forget|olvidar|oublier|dimenticare|esquecer
+adjectives|verrückt|-|crazy|loco|fou|pazzo|louco
+verbs|verstehen|-|to understand|entender|comprendre|capire|entender
+general|viel|-|much (a lot)|mucho|beaucoup|molto|muito
+general|vielleicht|-|maybe|quizás|peut-être|forse|talvez
+general|von|-|from / of|de|de|da / di|de
+general|vor|-|in front of / before|delante de / antes de|devant / avant|davanti a / prima di|na frente de / antes de
+people|der Vorname|Vornamen|first name|el nombre de pila|le prénom|il nome di battesimo|o primeiro nome
+verbs|sich vorstellen|-|to introduce oneself|presentarse|se présenter|presentarsi|apresentar-se
+# W
+adjectives|wahr|-|true|verdadero|vrai|vero|verdadeiro
+nature|der Wald|Wälder|forest|el bosque|la forêt|il bosco|a floresta
+verbs|wandern|-|to hike|hacer senderismo|faire de la randonnée|fare escursioni|fazer trilha
+general|wann|-|when|cuándo|quand|quando|quando
+adjectives|warm|-|warm|caliente (cálido)|chaud|caldo|quente
+verbs|warten|-|to wait|esperar|attendre|aspettare|esperar
+general|warum|-|why|por qué|pourquoi|perché|por que
+general|was|-|what|qué|quoi (que)|che cosa|o que
+verbs|waschen|-|to wash|lavar|laver|lavare|lavar
+food|das Wasser|-|water|el agua|l'eau|l'acqua|a água
+verbs|wecken|-|to wake (someone) up|despertar|réveiller|svegliare|acordar (alguém)
+body|weh tun|-|to hurt|doler|faire mal|fare male|doer
+adjectives|weit|-|far|lejos|loin|lontano|longe
+general|weiter|-|further (on)|adelante (seguir)|plus loin (continuer)|avanti (continuare)|adiante (continuar)
+general|welch-|-|which|cuál|quel|quale|qual
+general|wenig|-|little (few)|poco|peu|poco|pouco
+general|wer|-|who|quién|qui|chi|quem
+verbs|werden|-|to become|llegar a ser|devenir|diventare|tornar-se
+adjectives|wichtig|-|important|importante|important|importante|importante
+general|wie|-|how|cómo|comment|come|como
+general|wieder|-|again|otra vez|de nouveau|di nuovo|de novo
+verbs|wiederholen|-|to repeat|repetir|répéter|ripetere|repetir
+general|auf Wiedersehen|-|goodbye|adiós|au revoir|arrivederci|até logo
+general|wie viel|-|how much|cuánto|combien|quanto|quanto
+general|willkommen|-|welcome|bienvenido|bienvenue|benvenuto|bem-vindo
+general|wir|-|we|nosotros|nous|noi|nós
+general|wirklich|-|really|de verdad|vraiment|davvero|realmente
+verbs|wissen|-|to know (a fact)|saber|savoir|sapere|saber
+general|wo|-|where|dónde|où|dove|onde
+general|woher|-|where from|de dónde|d'où|da dove|de onde
+general|wohin|-|where to|adónde|où (direction)|dove (verso dove)|para onde
+verbs|wohnen|-|to live (reside)|vivir (residir)|habiter|abitare|morar
+home|die Wohnung|Wohnungen|flat (apartment)|el piso|l'appartement|l'appartamento|o apartamento
+home|das Wohnzimmer|Wohnzimmer|living room|el salón|le salon|il soggiorno|a sala de estar
+verbs|wollen|-|to want|querer|vouloir|volere|querer
+school|das Wort|Wörter|word|la palabra|le mot|la parola|a palavra
+adjectives|wunderbar|-|wonderful|maravilloso|merveilleux|meraviglioso|maravilhoso
+verbs|wünschen|-|to wish|desear|souhaiter|augurare (desiderare)|desejar
+food|die Wurst|Würste|sausage|la salchicha|la saucisse|la salsiccia|a salsicha
+# Z
+body|der Zahn|Zähne|tooth|el diente|la dent|il dente|o dente
+verbs|zeigen|-|to show|mostrar|montrer|mostrare|mostrar
+time|die Zeit|Zeiten|time|el tiempo|le temps|il tempo|o tempo
+media|die Zeitung|Zeitungen|newspaper|el periódico|le journal|il giornale|o jornal
+home|das Zimmer|Zimmer|room|la habitación|la chambre (la pièce)|la stanza|o quarto
+general|zu|-|to / too|a / demasiado|à / trop|a / troppo|para / demais
+general|zuerst|-|first (at first)|primero|d'abord|prima|primeiro
+travel|der Zug|Züge|train|el tren|le train|il treno|o trem
+general|zum Beispiel|-|for example|por ejemplo|par exemple|per esempio|por exemplo
+verbs|zumachen|-|to close|cerrar|fermer|chiudere|fechar
+general|zusammen|-|together|juntos|ensemble|insieme|juntos
+adjectives|zu sein|-|to be closed|estar cerrado|être fermé|essere chiuso|estar fechado
+# Wortgruppen (word groups) – entries not repeated in the alphabetical list
+media|der Blog|Blogs|blog|el blog|le blog|il blog|o blog
+media|der CD-Player|CD-Player|CD player|el reproductor de CD|le lecteur CD|il lettore CD|o aparelho de CD
+verbs|chatten|-|to chat (online)|chatear|chatter|chattare|bater papo (online)
+media|der Chat|Chats|chat|el chat|le chat|la chat|o bate-papo
+food|die Cola|Colas|cola|la cola|le coca|la coca-cola|a coca-cola
+adjectives|cool|-|cool|guay|cool|figo|legal
+media|die DVD|DVDs|DVD|el DVD|le DVD|il DVD|o DVD
+verbs|faxen|-|to fax|enviar un fax|faxer|inviare un fax|mandar fax
+media|das Fax|Faxe|fax|el fax|le fax|il fax|o fax
+verbs|googeln|-|to google|buscar en Google|googler|cercare su Google|pesquisar no Google
+media|die Homepage|Homepages|homepage|la página web|la page d'accueil|la homepage|a página inicial
+media|der Laptop|Laptops|laptop|el portátil|l'ordinateur portable|il portatile|o notebook
+media|der Link|Links|link|el enlace|le lien|il link|o link
+verbs|mailen|-|to e-mail|enviar un correo|envoyer un e-mail|mandare un'e-mail|mandar e-mail
+media|die Mailbox|Mailboxen|voicemail (mailbox)|el buzón de voz|la messagerie vocale|la segreteria (casella)|a caixa postal
+adjectives|online|-|online|en línea|en ligne|online|online
+media|das Smartphone|Smartphones|smartphone|el smartphone|le smartphone|lo smartphone|o smartphone
+verbs|surfen|-|to surf|navegar (surfear)|surfer|navigare (fare surf)|surfar (navegar)
+school|der Antwortbogen|Antwortbögen|answer sheet|la hoja de respuestas|la feuille de réponses|il foglio delle risposte|a folha de respostas
+school|die Aufgabe|Aufgaben|task (exercise)|la tarea (el ejercicio)|l'exercice (la tâche)|il compito (l'esercizio)|a tarefa (o exercício)
+verbs|ankreuzen|-|to tick (mark with a cross)|marcar con una cruz|cocher|segnare con una crocetta|marcar com um X
+general|das Kreuz|Kreuze|cross|la cruz|la croix|la croce|a cruz
+general|das Beispiel|Beispiele|example|el ejemplo|l'exemple|l'esempio|o exemplo
+adjectives|erlaubt|-|allowed|permitido|autorisé|permesso|permitido
+adjectives|falsch|-|wrong|falso (incorrecto)|faux|sbagliato|errado
+verbs|formulieren|-|to formulate|formular|formuler|formulare|formular
+general|das Gespräch|Gespräche|conversation|la conversación|la conversation|la conversazione|a conversa
+school|die Lösung|Lösungen|solution|la solución|la solution|la soluzione|a solução
+verbs|markieren|-|to mark (highlight)|marcar|marquer (surligner)|segnare (evidenziare)|marcar
+people|der Partner|Partner|partner (male)|el compañero|le partenaire|il compagno (partner)|o parceiro
+people|die Partnerin|Partnerinnen|partner (female)|la compañera|la partenaire|la compagna (partner)|a parceira
+school|der Teil|Teile|part|la parte|la partie|la parte|a parte
+school|der Test|Tests|test|el test (examen)|le test|il test|o teste
+school|der Text|Texte|text|el texto|le texte|il testo|o texto
+school|das Wörterbuch|Wörterbücher|dictionary|el diccionario|le dictionnaire|il dizionario|o dicionário
+people|der Architekt|Architekten|architect (male)|el arquitecto|l'architecte|l'architetto|o arquiteto
+people|die Architektin|Architektinnen|architect (female)|la arquitecta|l'architecte|l'architetta|a arquiteta
+people|der Hausmann|Hausmänner|househusband|el amo de casa|l'homme au foyer|il casalingo|o dono de casa
+people|die Hausfrau|Hausfrauen|housewife|el ama de casa|la femme au foyer|la casalinga|a dona de casa
+people|der Techniker|Techniker|technician (male)|el técnico|le technicien|il tecnico|o técnico
+people|die Technikerin|Technikerinnen|technician (female)|la técnica|la technicienne|la tecnica|a técnica
+people|der/die Angestellte|Angestellte|employee|el empleado|l'employé|l'impiegato|o funcionário
+people|der Lehrer|Lehrer|teacher (male)|el profesor|le professeur|l'insegnante (maestro)|o professor
+people|die Lehrerin|Lehrerinnen|teacher (female)|la profesora|la professeure|l'insegnante (maestra)|a professora
+people|der Künstler|Künstler|artist (male)|el artista|l'artiste|l'artista|o artista
+people|die Künstlerin|Künstlerinnen|artist (female)|la artista|l'artiste|l'artista|a artista
+people|der Ingenieur|Ingenieure|engineer (male)|el ingeniero|l'ingénieur|l'ingegnere|o engenheiro
+people|die Ingenieurin|Ingenieurinnen|engineer (female)|la ingeniera|l'ingénieure|l'ingegnera|a engenheira
+people|der Kaufmann|Kaufleute|businessman (salesman)|el comerciante|le commerçant|il commerciante|o comerciante
+people|die Kauffrau|Kauffrauen|businesswoman (saleswoman)|la comerciante|la commerçante|la commerciante|a comerciante
+people|der Schauspieler|Schauspieler|actor|el actor|l'acteur|l'attore|o ator
+people|die Schauspielerin|Schauspielerinnen|actress|la actriz|l'actrice|l'attrice|a atriz
+people|der Sekretär|Sekretäre|secretary (male)|el secretario|le secrétaire|il segretario|o secretário
+people|die Sekretärin|Sekretärinnen|secretary (female)|la secretaria|la secrétaire|la segretaria|a secretária
+people|der Vater|Väter|father|el padre|le père|il padre|o pai
+people|die Mutter|Mütter|mother|la madre|la mère|la madre|a mãe
+people|der Bruder|Brüder|brother|el hermano|le frère|il fratello|o irmão
+people|die Schwester|Schwestern|sister|la hermana|la sœur|la sorella|a irmã
+people|die Geschwister|-|siblings|los hermanos|les frères et sœurs|i fratelli|os irmãos
+people|die Tante|Tanten|aunt|la tía|la tante|la zia|a tia
+people|der Onkel|Onkel|uncle|el tío|l'oncle|lo zio|o tio
+people|die Großmutter|Großmütter|grandmother|la abuela|la grand-mère|la nonna|a avó
+people|der Großvater|Großväter|grandfather|el abuelo|le grand-père|il nonno|o avô
+colors|schwarz|-|black|negro|noir|nero|preto
+colors|grau|-|grey|gris|gris|grigio|cinza
+colors|blau|-|blue|azul|bleu|blu|azul
+colors|grün|-|green|verde|vert|verde|verde
+colors|weiß|-|white|blanco|blanc|bianco|branco
+colors|rot|-|red|rojo|rouge|rosso|vermelho
+colors|gelb|-|yellow|amarillo|jaune|giallo|amarelo
+colors|braun|-|brown|marrón|marron|marrone|marrom
+colors|blond|-|blond|rubio|blond|biondo|loiro
+travel|der Norden|-|north|el norte|le nord|il nord|o norte
+travel|der Süden|-|south|el sur|le sud|il sud|o sul
+travel|der Westen|-|west|el oeste|l'ouest|l'ovest|o oeste
+travel|der Osten|-|east|el este|l'est|l'est|o leste
+travel|Deutschland|-|Germany|Alemania|l'Allemagne|la Germania|a Alemanha
+people|der/die Deutsche|Deutsche|German (person)|el alemán|l'Allemand|il tedesco|o alemão
+adjectives|deutsch|-|German|alemán|allemand|tedesco|alemão
+school|auf Deutsch|-|in German|en alemán|en allemand|in tedesco|em alemão
+travel|Europa|-|Europe|Europa|l'Europe|l'Europa|a Europa
+people|der Europäer|Europäer|European (person)|el europeo|l'Européen|l'europeo|o europeu
+adjectives|europäisch|-|European|europeo|européen|europeo|europeu
+travel|Italien|-|Italy|Italia|l'Italie|l'Italia|a Itália
+people|der Italiener|Italiener|Italian (person)|el italiano|l'Italien|l'italiano|o italiano
+adjectives|italienisch|-|Italian|italiano|italien|italiano|italiano
+travel|England|-|England|Inglaterra|l'Angleterre|l'Inghilterra|a Inglaterra
+people|der Engländer|Engländer|Englishman|el inglés|l'Anglais|l'inglese|o inglês
+adjectives|englisch|-|English|inglés|anglais|inglese|inglês
+travel|die Türkei|-|Turkey|Turquía|la Turquie|la Turchia|a Turquia
+adjectives|türkisch|-|Turkish|turco|turc|turco|turco
+numbers|der Meter|Meter|metre|el metro|le mètre|il metro|o metro
+numbers|der Kilometer|Kilometer|kilometre|el kilómetro|le kilomètre|il chilometro|o quilômetro
+numbers|der Liter|Liter|litre|el litro|le litre|il litro|o litro
+numbers|das Gramm|-|gram|el gramo|le gramme|il grammo|o grama
+numbers|das Kilo|-|kilo|el kilo|le kilo|il chilo|o quilo
+school|die Grundschule|Grundschulen|primary school|la escuela primaria|l'école primaire|la scuola elementare|a escola primária
+school|das Gymnasium|Gymnasien|grammar school (secondary school)|el instituto|le lycée|il liceo|o ensino médio (liceu)
+school|die Sprachschule|Sprachschulen|language school|la escuela de idiomas|l'école de langues|la scuola di lingue|a escola de idiomas
+school|Mathematik|-|mathematics|las matemáticas|les mathématiques|la matematica|a matemática
+school|Englisch (Schulfach)|-|English (subject)|el inglés|l'anglais|l'inglese|o inglês
+school|Geografie|-|geography|la geografía|la géographie|la geografia|a geografia
+school|Kunst|-|art|el arte (la plástica)|les arts plastiques|l'arte|a arte
+school|Physik|-|physics|la física|la physique|la fisica|a física
+school|Chemie|-|chemistry|la química|la chimie|la chimica|a química
+shopping|der Euro|Euros|euro|el euro|l'euro|l'euro|o euro
+shopping|der Cent|Cents|cent|el céntimo|le centime|il centesimo|o centavo
+numbers|eins|-|one|uno|un|uno|um
+numbers|zwei|-|two|dos|deux|due|dois
+numbers|drei|-|three|tres|trois|tre|três
+numbers|vier|-|four|cuatro|quatre|quattro|quatro
+numbers|fünf|-|five|cinco|cinq|cinque|cinco
+numbers|sechs|-|six|seis|six|sei|seis
+numbers|sieben|-|seven|siete|sept|sette|sete
+numbers|acht|-|eight|ocho|huit|otto|oito
+numbers|neun|-|nine|nueve|neuf|nove|nove
+numbers|zehn|-|ten|diez|dix|dieci|dez
+numbers|elf|-|eleven|once|onze|undici|onze
+numbers|zwölf|-|twelve|doce|douze|dodici|doze
+numbers|dreizehn|-|thirteen|trece|treize|tredici|treze
+numbers|vierzehn|-|fourteen|catorce|quatorze|quattordici|catorze
+numbers|fünfzehn|-|fifteen|quince|quinze|quindici|quinze
+numbers|sechzehn|-|sixteen|dieciséis|seize|sedici|dezesseis
+numbers|siebzehn|-|seventeen|diecisiete|dix-sept|diciassette|dezessete
+numbers|achtzehn|-|eighteen|dieciocho|dix-huit|diciotto|dezoito
+numbers|neunzehn|-|nineteen|diecinueve|dix-neuf|diciannove|dezenove
+numbers|zwanzig|-|twenty|veinte|vingt|venti|vinte
+numbers|dreißig|-|thirty|treinta|trente|trenta|trinta
+numbers|vierzig|-|forty|cuarenta|quarante|quaranta|quarenta
+numbers|fünfzig|-|fifty|cincuenta|cinquante|cinquanta|cinquenta
+numbers|sechzig|-|sixty|sesenta|soixante|sessanta|sessenta
+numbers|siebzig|-|seventy|setenta|soixante-dix|settanta|setenta
+numbers|achtzig|-|eighty|ochenta|quatre-vingts|ottanta|oitenta
+numbers|neunzig|-|ninety|noventa|quatre-vingt-dix|novanta|noventa
+numbers|hundert|-|hundred|cien|cent|cento|cem
+numbers|tausend|-|thousand|mil|mille|mille|mil
+time|Ostern|-|Easter|la Pascua|Pâques|la Pasqua|a Páscoa
+time|Weihnachten|-|Christmas|la Navidad|Noël|il Natale|o Natal
+time|der Karneval|-|carnival|el carnaval|le carnaval|il carnevale|o carnaval
+time|der Frühling|-|spring|la primavera|le printemps|la primavera|a primavera
+time|der Sommer|-|summer|el verano|l'été|l'estate|o verão
+time|der Herbst|-|autumn|el otoño|l'automne|l'autunno|o outono
+time|der Winter|-|winter|el invierno|l'hiver|l'inverno|o inverno
+time|der Januar|-|January|enero|janvier|gennaio|janeiro
+time|der Februar|-|February|febrero|février|febbraio|fevereiro
+time|der März|-|March|marzo|mars|marzo|março
+time|der April|-|April|abril|avril|aprile|abril
+time|der Mai|-|May|mayo|mai|maggio|maio
+time|der Juni|-|June|junio|juin|giugno|junho
+time|der Juli|-|July|julio|juillet|luglio|julho
+time|der August|-|August|agosto|août|agosto|agosto
+time|der September|-|September|septiembre|septembre|settembre|setembro
+time|der Oktober|-|October|octubre|octobre|ottobre|outubro
+time|der November|-|November|noviembre|novembre|novembre|novembro
+time|der Dezember|-|December|diciembre|décembre|dicembre|dezembro
+time|der Morgen|Morgen|morning|la mañana|le matin|la mattina|a manhã
+time|der Vormittag|Vormittage|late morning|la mañana (antes del mediodía)|la matinée|la mattinata|o fim da manhã
+time|der Mittag|Mittage|noon (midday)|el mediodía|le midi|il mezzogiorno|o meio-dia
+time|der Nachmittag|Nachmittage|afternoon|la tarde|l'après-midi|il pomeriggio|a tarde
+time|der Abend|Abende|evening|la noche (la tarde)|le soir|la sera|a noite (o fim da tarde)
+time|die Nacht|Nächte|night|la noche|la nuit|la notte|a noite
+time|halb|-|half (past)|y media|et demie|e mezza|e meia
+time|die Minute|Minuten|minute|el minuto|la minute|il minuto|o minuto
+time|die Stunde|Stunden|hour|la hora|l'heure|l'ora|a hora
+time|der Tag|Tage|day|el día|le jour|il giorno|o dia
+time|die Woche|Wochen|week|la semana|la semaine|la settimana|a semana
+time|das Jahr|Jahre|year|el año|l'année|l'anno|o ano
+time|der Sonntag|Sonntage|Sunday|el domingo|le dimanche|la domenica|o domingo
+time|der Montag|Montage|Monday|el lunes|le lundi|il lunedì|a segunda-feira
+time|der Dienstag|Dienstage|Tuesday|el martes|le mardi|il martedì|a terça-feira
+time|der Mittwoch|Mittwoche|Wednesday|el miércoles|le mercredi|il mercoledì|a quarta-feira
+time|der Donnerstag|Donnerstage|Thursday|el jueves|le jeudi|il giovedì|a quinta-feira
+time|der Freitag|Freitage|Friday|el viernes|le vendredi|il venerdì|a sexta-feira
+time|der Samstag|Samstage|Saturday|el sábado|le samedi|il sabato|o sábado
+time|das Wochenende|Wochenenden|weekend|el fin de semana|le week-end|il fine settimana|o fim de semana
