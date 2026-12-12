@@ -21,8 +21,8 @@ describe('export and import', () => {
   });
 
   it('rejects files from elsewhere and drops malformed cards', () => {
-    expect(() => importState('nope')).toThrow(/JSON/);
-    expect(() => importState('{"app":"other"}')).toThrow(/not a progress export/);
+    expect(() => importState('nope')).toThrow(/json/);
+    expect(() => importState('{"app":"other"}')).toThrow(/foreign/);
     const file = JSON.parse(exportState(defaultState()));
     file.state.progress = { de: { ok: { box: 1, due: '2026-12-13', last: '2026-12-12', known: 0, unknown: 1 }, bad: { box: 9 } }, xx: {} };
     expect(importState(JSON.stringify(file)).progress).toEqual({ de: { ok: { box: 1, due: '2026-12-13', last: '2026-12-12', known: 0, unknown: 1 } } });

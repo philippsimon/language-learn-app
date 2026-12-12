@@ -1,9 +1,11 @@
 import 'vuetify/styles';
 import { createVuetify } from 'vuetify';
 import { aliases, mdi } from 'vuetify/iconsets/mdi-svg';
+import { de, en, es, fr, it, pt } from 'vuetify/locale';
 
 export const vuetify = createVuetify({
   icons: { defaultSet: 'mdi', aliases, sets: { mdi } },
+  locale: { locale: 'en', fallback: 'en', messages: { de, en, es, fr, it, pt } },
   theme: {
     defaultTheme: 'light',
     themes: {

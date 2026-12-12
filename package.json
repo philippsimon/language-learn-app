@@ -18,6 +18,7 @@
   "dependencies": {
     "@mdi/js": "^7.4.47",
     "vue": "^3.5.47",
+    "vue-i18n": "^11.4.29",
     "vuetify": "^4.4.0"
   },
   "devDependencies": {

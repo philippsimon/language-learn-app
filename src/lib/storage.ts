@@ -1,5 +1,5 @@
 import { isDay } from './dates.ts';
-import { LANGS, MAX_TARGET_LANGS, isLang, type Lang } from './languages.ts';
+import { LANGS, MAX_TARGET_LANGS, detectLanguage, isLang, type Lang } from './languages.ts';
 import { isBox, type CardState } from './leitner.ts';
 import { TOPICS } from './words.ts';
 
@@ -22,6 +22,8 @@ export interface Settings {
   /** forward: base → targets, backward: targets → base, mixed: random. */
   direction: Direction;
   theme: ThemeChoice;
+  /** Language of the user interface; auto follows the browser. */
+  uiLang: Lang | 'auto';
 }
 
 export interface DayLog {
@@ -45,8 +47,10 @@ export interface ExportFile {
   state: AppState;
 }
 
+/** First-visit defaults: the browser language is the known one, German is learned (English for German speakers). */
 export function defaultSettings(): Settings {
-  return { baseLang: 'en', targetLangs: ['de'], newPerDay: 10, topics: [], direction: 'forward', theme: 'system' };
+  const baseLang = detectLanguage();
+  return { baseLang, targetLangs: [baseLang === 'de' ? 'en' : 'de'], newPerDay: 10, topics: [], direction: 'forward', theme: 'system', uiLang: 'auto' };
 }
 
 export function defaultState(): AppState {
@@ -84,6 +88,7 @@ export function sanitizeSettings(value: unknown): Settings {
     topics,
     direction,
     theme,
+    uiLang: isLang(value.uiLang) ? value.uiLang : 'auto',
   };
 }
 
@@ -95,10 +100,18 @@ function sanitizeCard(value: unknown): CardState | undefined {
   return { box: value.box, due: value.due, last: value.last, known, unknown };
 }
 
+export type ImportErrorCode = 'json' | 'foreign' | 'version';
+
+export class ImportError extends Error {
+  constructor(readonly code: ImportErrorCode) {
+    super(`Import failed: ${code}`);
+  }
+}
+
 /** Validates untrusted data (localStorage or an uploaded file) and drops anything malformed. */
 export function sanitizeState(value: unknown): AppState {
   if (!isRecord(value) || value.version !== STATE_VERSION) {
-    throw new Error('Unsupported or missing progress format version.');
+    throw new ImportError('version');
   }
   const progress: AppState['progress'] = {};
   if (isRecord(value.progress)) {
@@ -145,16 +158,16 @@ export function exportState(state: AppState, now: Date = new Date()): string {
   return JSON.stringify(file, null, 2);
 }
 
-/** Parses an exported file. Throws an Error with a readable message on invalid input. */
+/** Parses an exported file. Throws an ImportError on invalid input. */
 export function importState(text: string): AppState {
   let parsed: unknown;
   try {
     parsed = JSON.parse(text);
   } catch {
-    throw new Error('The file is not valid JSON.');
+    throw new ImportError('json');
   }
   if (!isRecord(parsed) || parsed.app !== EXPORT_APP_ID) {
-    throw new Error('The file is not a progress export of this app.');
+    throw new ImportError('foreign');
   }
   return sanitizeState(parsed.state);
 }
