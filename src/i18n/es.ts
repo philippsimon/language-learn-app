@@ -77,7 +77,9 @@ export default {
   words: {
     search: 'Buscar',
     topic: 'Tema',
-    info: '{n} palabras de la lista del Goethe-Zertifikat A1: Fit in Deutsch 1. El número indica la caja de Leitner (1–5) de cada idioma de estudio.',
+    priority: 'Prioridad',
+    priorities: { 1: '1 – aprender primero', 2: '2 – útil', 3: '3 – menos común' },
+    info: '{n} palabras de la lista del Goethe-Zertifikat A1: Fit in Deutsch 1. El número indica la caja de Leitner (1–5) de cada idioma de estudio. Las palabras con prioridad 1 se introducen primero.',
   },
   progress: {
     summary: '{studied} / {total} palabras · {due} pendientes',

@@ -6,7 +6,27 @@ export interface Word {
   topic: string;
   /** German plural, if the word is a noun with a plural form. */
   plural?: string;
+  /** Translations; several meanings are separated by ";" (see `alternatives`). */
   text: Record<Lang, string>;
+  /** 1 = learn first, 2 = useful, 3 = less common. New words are introduced in this order. */
+  priority: Priority;
+}
+
+export const PRIORITIES = [1, 2, 3] as const;
+export type Priority = (typeof PRIORITIES)[number];
+
+export interface Alternative {
+  text: string;
+  /** Short note on when this translation applies, e.g. "school" or "music". */
+  context?: string;
+}
+
+/** Splits "card; map; ticket (cinema, train)" into translations with optional context notes. */
+export function alternatives(text: string): Alternative[] {
+  return text.split(';').map(part => part.trim()).filter(Boolean).map(part => {
+    const match = /^(.*?)\s*\(([^()]*)\)$/.exec(part);
+    return match?.[1] ? { text: match[1], context: match[2] } : { text: part };
+  });
 }
 
 export const TOPICS: Record<string, string> = {
@@ -41,7 +61,7 @@ export function slugify(text: string): string {
 
 /**
  * Parses the word list. Each non-comment line is
- * `topic|German|German plural|en|es|fr|it|pt`; `-` means "no plural".
+ * `topic|German|German plural|en|es|fr|it|pt|priority`; `-` means "no plural".
  */
 export function parseWordList(source: string): Word[] {
   const words: Word[] = [];
@@ -50,10 +70,15 @@ export function parseWordList(source: string): Word[] {
     const line = raw.trim();
     if (!line || line.startsWith('#')) return;
     const fields = line.split('|').map(field => field.trim());
-    if (fields.length !== 8 || fields.some(field => !field)) {
-      throw new Error(`Word list line ${index + 1}: expected 8 nonempty fields`);
+    if (fields.length !== 9 || fields.some(field => !field)) {
+      throw new Error(`Word list line ${index + 1}: expected 9 nonempty fields`);
     }
-    const [topic, de, plural, ...translations] = fields as [string, string, string, ...string[]];
+    const [topic, de, plural, ...rest] = fields as [string, string, string, ...string[]];
+    const translations = rest.slice(0, 5);
+    const priority = Number(rest[5]);
+    if (!(PRIORITIES as readonly number[]).includes(priority)) {
+      throw new Error(`Word list line ${index + 1}: priority must be 1, 2 or 3`);
+    }
     if (!(topic in TOPICS)) {
       throw new Error(`Word list line ${index + 1}: unknown topic ${topic}`);
     }
@@ -66,7 +91,7 @@ export function parseWordList(source: string): Word[] {
     LANGS.slice(1).forEach((lang, i) => {
       text[lang] = translations[i] ?? '';
     });
-    words.push({ id, topic, text, ...(plural !== '-' ? { plural } : {}) });
+    words.push({ id, topic, text, priority: priority as Priority, ...(plural !== '-' ? { plural } : {}) });
   });
   return words;
 }

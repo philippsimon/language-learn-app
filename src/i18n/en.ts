@@ -75,7 +75,9 @@ export default {
   words: {
     search: 'Search',
     topic: 'Topic',
-    info: '{n} words from the Goethe-Zertifikat A1: Fit in Deutsch 1 word list. The number shows the Leitner box (1–5) of each studied language.',
+    priority: 'Priority',
+    priorities: { 1: '1 – learn first', 2: '2 – useful', 3: '3 – less common' },
+    info: '{n} words from the Goethe-Zertifikat A1: Fit in Deutsch 1 word list. The number shows the Leitner box (1–5) of each studied language. Words with priority 1 are introduced first.',
   },
   progress: {
     summary: '{studied} / {total} words · {due} due',

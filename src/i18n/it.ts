@@ -77,7 +77,9 @@ export default {
   words: {
     search: 'Cerca',
     topic: 'Argomento',
-    info: '{n} parole dalla lista del Goethe-Zertifikat A1: Fit in Deutsch 1. Il numero indica la scatola di Leitner (1–5) di ogni lingua di studio.',
+    priority: 'Priorità',
+    priorities: { 1: '1 – da imparare prima', 2: '2 – utile', 3: '3 – meno comune' },
+    info: '{n} parole dalla lista del Goethe-Zertifikat A1: Fit in Deutsch 1. Il numero indica la scatola di Leitner (1–5) di ogni lingua di studio. Le parole con priorità 1 vengono introdotte per prime.',
   },
   progress: {
     summary: '{studied} / {total} parole · {due} da ripassare',
