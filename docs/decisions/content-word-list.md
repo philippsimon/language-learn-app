@@ -17,7 +17,9 @@ months, jobs, family, ...).
 ## Decision and rationale
 
 - `src/data/goethe-a1-fit1.txt` holds one line per word:
-  `topic|German|plural|en|es|fr|it|pt`. It contains the headwords of the
+  `topic|German|plural|en|es|fr|it|pt|priority`. Several translations are
+  separated by `;`, with an optional context note in brackets (REQ-016).
+  Priorities 1–3 come from word frequency plus manual adjustment (REQ-015). It contains the headwords of the
   alphabetical list and the word groups (706 entries after merging), German
   nouns with article and plural. Example sentences are not copied.
 - Translations into English, Spanish, French, Italian and Portuguese were

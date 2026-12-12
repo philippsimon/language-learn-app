@@ -77,7 +77,9 @@ export default {
   words: {
     search: 'Suchen',
     topic: 'Thema',
-    info: '{n} Wörter aus der Wortliste Goethe-Zertifikat A1: Fit in Deutsch 1. Die Zahl zeigt das Lernkartei-Fach (1–5) jeder Lernsprache.',
+    priority: 'Priorität',
+    priorities: { 1: '1 – zuerst lernen', 2: '2 – nützlich', 3: '3 – seltener' },
+    info: '{n} Wörter aus der Wortliste Goethe-Zertifikat A1: Fit in Deutsch 1. Die Zahl zeigt das Lernkartei-Fach (1–5) jeder Lernsprache. Wörter mit Priorität 1 kommen zuerst dran.',
   },
   progress: {
     summary: '{studied} / {total} Wörter · {due} fällig',

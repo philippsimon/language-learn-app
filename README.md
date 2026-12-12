@@ -25,7 +25,10 @@ spaced-repetition flashcards. It starts with the
 - **Translated interface** ([REQ-014](docs/requirements/REQ-014.md)): German,
   English, Spanish, French, Italian and European Portuguese with vue-i18n. The
   browser language is the default; change it under Settings → App language.
-- Word list with search, topics and boxes; progress per language; read-aloud
+- **Priorities and several meanings** ([REQ-015](docs/requirements/REQ-015.md),
+  [REQ-016](docs/requirements/REQ-016.md)): common words are introduced first;
+  words with several translations show each with a context note.
+- Word list with search, topics, priority and boxes; progress per language; read-aloud
   buttons; light and dark themes (proposed extras REQ-011 to REQ-013).
 
 Keyboard: `Space` shows the answer, `→` = knew (all), `←` = didn't know (all).
@@ -65,7 +68,7 @@ Vue 3 + Vuetify 4 + vue-i18n + TypeScript, built with Vite, tested with Vitest. 
 ## Project structure
 
 - `src/data/goethe-a1-fit1.txt`: the word list, one line per word
-  (`topic|German|plural|en|es|fr|it|pt`).
+  (`topic|German|plural|en|es|fr|it|pt|priority`; several translations separated by `;`, context in brackets).
 - `src/lib/`: framework-free logic (`leitner.ts` scheduling, `session.ts`
   session queue, `storage.ts` persistence/import/export, `words.ts` parsing).
 - `src/components/`: the Study, Words, Progress and Settings screens.

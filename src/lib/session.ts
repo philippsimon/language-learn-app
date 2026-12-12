@@ -59,7 +59,9 @@ export function planSession(words: Word[], state: AppState, today: string, rando
   const reviews: SessionCard[] = [];
   const fresh: SessionCard[] = [];
   let newLeft = newWordsLeftToday(state, today);
-  for (const word of wordsInScope(words, state)) {
+  // Stable sort: higher-priority words are introduced first, in list order.
+  const ordered = [...wordsInScope(words, state)].sort((a, b) => a.priority - b.priority);
+  for (const word of ordered) {
     const due = targetLangs.filter(lang => isDue(cardState(state, lang, word.id), today));
     const unseen = targetLangs.filter(lang => !cardState(state, lang, word.id));
     if (due.length) {

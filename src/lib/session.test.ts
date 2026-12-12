@@ -7,6 +7,7 @@ const words: Word[] = ['eins', 'zwei', 'drei', 'vier', 'fuenf'].map(id => ({
   id,
   topic: 'numbers',
   text: { de: id, en: id, es: id, fr: id, it: id, pt: id },
+  priority: 1,
 }));
 const today = '2026-12-12';
 const noShuffle = () => 0.99;
@@ -31,6 +32,11 @@ describe('planSession', () => {
     s.progress.es = { vier: { box: 3, due: '2026-12-20', last: '2026-12-10', known: 2, unknown: 0 } };
     const plan = planSession(words, s, today, noShuffle);
     expect(plan.cards).toEqual([{ wordId: 'vier', langs: ['en'], backward: false, repeat: false }]);
+  });
+
+  it('introduces higher-priority words first', () => {
+    const mixed = words.map((word, i) => ({ ...word, priority: (i < 3 ? 2 : 1) as 1 | 2 }));
+    expect(planSession(mixed, state(), today, noShuffle).cards.map(card => card.wordId)).toEqual(['vier', 'fuenf', 'eins']);
   });
 
   it('respects new words already introduced today', () => {
